@@ -1,0 +1,27 @@
+{
+  "name": "audit-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "audit": "node index.js",
+    "api": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "playwright",
+    "audit",
+    "datalayer",
+    "testing"
+  ],
+  "author": "Prasad Gore",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^4.22.1",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "playwright": "^1.58.2",
+    "uuid": "^13.0.0"
+  }
+}

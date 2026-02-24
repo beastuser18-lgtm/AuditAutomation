@@ -1,0 +1,21 @@
+{
+  "name": "click-audit-frontend",
+  "version": "1.0.0",
+  "description": "Click Audit UI - React Frontend for audit reporting",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.3.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  }
+}
+    

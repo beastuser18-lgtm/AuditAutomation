@@ -1,0 +1,566 @@
+{
+  "summary": {
+    "total": 35,
+    "success": 13,
+    "failure": 0,
+    "error": 22
+  },
+  "results": [
+    {
+      "element": {
+        "text": "APPLY",
+        "tag": "BUTTON",
+        "class": "btn btn--primary btn--animated desktop",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": false,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "",
+        "tag": "BUTTON",
+        "class": "btn btn--scroll-to-top",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "Dropdown opened",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": false,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": false,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "APPLY",
+        "tag": "BUTTON",
+        "class": "offer-banner-btn btn btn--primary fw-500",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "Dropdown opened",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": false,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": false,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "12",
+        "tag": "BUTTON",
+        "class": "disabled clickable calculator-button flex flex-align-center flex-jc-center",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": false,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "24",
+        "tag": "BUTTON",
+        "class": "disabled clickable calculator-button flex flex-align-center flex-jc-center",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": false,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "36",
+        "tag": "BUTTON",
+        "class": "disabled clickable calculator-button flex flex-align-center flex-jc-center",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Element focused",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": true,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "48",
+        "tag": "BUTTON",
+        "class": "disabled clickable calculator-button flex flex-align-center flex-jc-center",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": false,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "60",
+        "tag": "BUTTON",
+        "class": "clickable calculator-button flex flex-align-center flex-jc-center",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Element focused",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": true,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "72",
+        "tag": "BUTTON",
+        "class": "clickable calculator-button flex flex-align-center flex-jc-center",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Element focused",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": true,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "84",
+        "tag": "BUTTON",
+        "class": "clickable calculator-button flex flex-align-center flex-jc-center",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Element focused",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": true,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "96",
+        "tag": "BUTTON",
+        "class": "clickable calculator-button flex flex-align-center flex-jc-center",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": false,
+        "pageScrolled": false,
+        "elementFocused": false,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "APPLY",
+        "tag": "BUTTON",
+        "class": "btn btn--primary btn--animated flex-row-center primary-apply-cta",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "DOM changed",
+          "Dropdown opened",
+          "Modal opened",
+          "Page scrolled",
+          "Element focused",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": true,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": true,
+        "pageScrolled": true,
+        "elementFocused": true,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "text": "×",
+        "tag": "BUTTON",
+        "class": "modal__close video-modal-close-icon",
+        "id": "",
+        "url": "https://www.bajajfinserv.in/personal-loan",
+        "detectedActions": [
+          "Dropdown opened",
+          "Modal opened",
+          "Page scrolled",
+          "Element focused",
+          "Class toggled"
+        ],
+        "type": "button"
+      },
+      "status": "SUCCESS",
+      "conditions": {
+        "domChanged": false,
+        "urlChanged": false,
+        "videoPlaying": false,
+        "dropdownOpened": true,
+        "modalOpened": true,
+        "pageScrolled": true,
+        "elementFocused": true,
+        "classToggled": true,
+        "contentChanged": true
+      }
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > ARTICLE.tenure-tab-list.l:pt-16.pt-12:nth-of-type(2) > DIV.flex.flex-jc-space-btw:nth-of-type(1) > SPAN.bf-icon-info.tooltip-xaop--icon.fs-14.tenure-tab-list__tooltip:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > ARTICLE.tenure-tab-list.l:pt-16.pt-12:nth-of-type(2) > DIV.tenure-tab-list__tabs:nth-of-type(2) > DIV.overflow-scroll.carousel-style.carousel-style--equal-height:nth-of-type(1) > DIV.swiper-wrap-container:nth-of-type(1) > DIV.cl-1-prev.swiper-button-prev:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.variant-tabs__tool.flex.flex-jc-space-btw:nth-of-type(1) > SPAN.bf-icon-info.tooltip-xaop--icon.fs-14.undefined:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide.swiper-slide-active:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide.swiper-slide-active:nth-of-type(1) > P.variant-tabs__variant-list__item__title.flex.flex-align-center:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide.swiper-slide-active:nth-of-type(1) > P.variant-tabs__variant-list__item__title.flex.flex-align-center:nth-of-type(1) > STRONG:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide.swiper-slide-active:nth-of-type(1) > DIV:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide.swiper-slide-active:nth-of-type(1) > DIV:nth-of-type(1) > DIV.variant-tabs__variant-list__item__desc.flex.flex-column:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide.swiper-slide-active:nth-of-type(1) > DIV:nth-of-type(1) > DIV.variant-tabs__variant-list__item__desc.flex.flex-column:nth-of-type(1) > STRONG.fs-14.variant-tabs__variant-list__item__desc__amt:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide.swiper-slide-active:nth-of-type(1) > DIV:nth-of-type(1) > DIV.variant-tabs__variant-list__item__desc.flex.flex-column:nth-of-type(1) > DIV.fs-12:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide.swiper-slide-active:nth-of-type(1) > DIV:nth-of-type(1) > DIV.variant-tabs__variant-list__item__desc.flex.flex-column:nth-of-type(1) > DIV.fs-12:nth-of-type(2)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide:nth-of-type(3)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide:nth-of-type(3) > P.variant-tabs__variant-list__item__title.flex.flex-align-center:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide:nth-of-type(3) > P.variant-tabs__variant-list__item__title.flex.flex-align-center:nth-of-type(1) > STRONG:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide:nth-of-type(3) > DIV:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide:nth-of-type(3) > DIV:nth-of-type(1) > DIV.variant-tabs__variant-list__item__desc.flex.flex-column:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide:nth-of-type(3) > DIV:nth-of-type(1) > DIV.variant-tabs__variant-list__item__desc.flex.flex-column:nth-of-type(1) > STRONG.fs-14.variant-tabs__variant-list__item__desc__amt:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide:nth-of-type(3) > DIV:nth-of-type(1) > DIV.variant-tabs__variant-list__item__desc.flex.flex-column:nth-of-type(1) > DIV.fs-12:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.carousel-style.carousel-style--equal-height.carousel-style--swiper-hover.variant-tabs__variant-list:nth-of-type(2) > DIV.swiper-wrap-container:nth-of-type(1) > SWIPER-CONTAINER:nth-of-type(1) > SWIPER-SLIDE.variant-tabs__variant-list__item.swiper-slide:nth-of-type(3) > DIV:nth-of-type(1) > DIV.variant-tabs__variant-list__item__desc.flex.flex-column:nth-of-type(1) > DIV.fs-12:nth-of-type(2)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.flex.flex-jc-space-btw.mb-12.pr-16:nth-of-type(3) > DIV.variant-tabs__video.flex.fw-500.flex-jc-end:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.flex.flex-jc-space-btw.mb-12.pr-16:nth-of-type(3) > DIV.variant-tabs__video.flex.fw-500.flex-jc-end:nth-of-type(1) > SPAN.flex-row-align-center.fs-14:nth-of-type(1)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    },
+    {
+      "element": {
+        "selector": "BODY.xaop-template.app-header-enabled:nth-of-type(1) > SECTION.container-fluid.main-content.xaop-main-content:nth-of-type(1) > DIV.root.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.container.responsivegrid:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12.aem-Grid--phone--12:nth-of-type(1) > DIV.responsivegrid.grid-two.aem-GridColumn--default--none.aem-GridColumn--phone--none.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--offset--phone--0.aem-GridColumn--offset--default--0.aem-GridColumn--default--4:nth-of-type(5) > DIV.aem-Grid.aem-Grid--4.aem-Grid--default--4.aem-Grid--phone--12:nth-of-type(1) > DIV.experiencefragment.aem-GridColumn--phone--12.aem-GridColumn.aem-GridColumn--default--4:nth-of-type(3) > DIV.cmp-experiencefragment.cmp-experiencefragment--personal-loan-calculator:nth-of-type(1) > DIV.cmp-container:nth-of-type(1) > DIV.aem-Grid.aem-Grid--12.aem-Grid--default--12:nth-of-type(1) > DIV.personalLoanCalculator.componentseo.aem-GridColumn.aem-GridColumn--default--12:nth-of-type(1) > DIV.pdp-calculator:nth-of-type(1) > SECTION.pl-calculator:nth-of-type(1) > DIV.variant-tabs.l:pt-16:nth-of-type(1) > DIV.flex.flex-jc-space-btw.mb-12.pr-16:nth-of-type(3) > DIV.variant-tabs__video.flex.fw-500.flex-jc-end:nth-of-type(1) > SPAN.video-play-icon.video-play-icon--with-bg.video-play-icon--video-cta.video-play-icon--blink:nth-of-type(2)",
+        "type": "other",
+        "tag": "ELEMENT"
+      },
+      "status": "ERROR",
+      "error": "page.$: SyntaxError: Failed to execute 'matches' o"
+    }
+  ]
+}

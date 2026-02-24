@@ -1,0 +1,5940 @@
+{
+  "website": "https://www.bajajfinserv.in/personal-loan",
+  "auditType": "Enterprise Image Audit",
+  "timestamp": "2026-02-24T09:10:42.456Z",
+  "summary": {
+    "total": 399,
+    "pass": 30,
+    "warning": 364,
+    "fail": 5,
+    "critical": 0,
+    "accessibilityIssues": 1
+  },
+  "images": [
+    {
+      "index": 1,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bajaj-logo-12-11?scl=1&fmt=png-alpha",
+      "alt": "Bajaj Finserv",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 244,
+      "naturalHeight": 97,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 2,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/fd-max-9?scl=1&fmt=png-alpha",
+      "alt": "Fixed Deposit (FD)",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 3,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/personal-loan-v1-4?scl=1&fmt=png-alpha",
+      "alt": "Personal Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 4,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gold-loan-icon?scl=1&fmt=png-alpha",
+      "alt": "Gold Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 5,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/ca-4?scl=1&fmt=png-alpha",
+      "alt": "Chartered Accountant Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 318,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 6,
+      "src": "/content/dam/bajajfinserv/web/in/en/homepage/new-homepage-icons/demat-alert-new-17.png",
+      "alt": "Demat Account",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 192,
+      "naturalHeight": 192,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 7,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/cibil-5?scl=1&fmt=png-alpha",
+      "alt": "cibil",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 8,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/two-wheeler-loan-43?scl=1&fmt=png-alpha",
+      "alt": "Two-Wheeler Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 120,
+      "naturalHeight": 120,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 9,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-aganist-card-10-jan?scl=1&fmt=png-alpha",
+      "alt": "Loan against car",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 10,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bajaj-mall-v1-1?scl=1&fmt=png-alpha",
+      "alt": "Shop on Easy EMIs",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 11,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/doctor-14?scl=1&fmt=png-alpha",
+      "alt": "Doctor Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 318,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 12,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/wallet-care-v4-1?scl=1&fmt=png-alpha",
+      "alt": "Wallet",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 13,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/personal-loan-v4?scl=1&fmt=png-alpha",
+      "alt": "Insta Personal Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 14,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/get-the-supercard-v4?scl=1&fmt=png-alpha",
+      "alt": "Get the SuperCard",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 15,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/term-life-insurance-icon?scl=1&fmt=png-alpha",
+      "alt": "Term Life Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 16,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/top-up-health-insurance-7?scl=1&fmt=png-alpha",
+      "alt": "Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 17,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-50?scl=1&fmt=png-alpha",
+      "alt": "home-loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 396,
+      "naturalHeight": 396,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 18,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/prime-logo-3?scl=1&fmt=png-alpha",
+      "alt": "Save more with Bajaj Prime",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 19,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/clbt-icon?scl=1&fmt=png-alpha",
+      "alt": "Car Loan Balance Transfer and Top-up",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 20,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/rupee-coins-in-hand-new?scl=1&fmt=png-alpha",
+      "alt": "Fixed Deposit (IFA) Partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 21,
+      "src": "/content/dam/bajajfinserv/web/in/en/header-and-navigation/partner/borrow-share-money-hand%20loan-new.png",
+      "alt": "Loan (DSA) Partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 22,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/hand-loan-bag-money-new?scl=1&fmt=png-alpha",
+      "alt": "Debt Management Partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 147,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 23,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/persons-customers-profile-new?scl=1&fmt=png-alpha",
+      "alt": "EMI Network Partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 24,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/stores-network-shop-warehouse-new?scl=1&fmt=png-alpha",
+      "alt": "Become a Merchant",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 25,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/demat-and-mutual-fund-partner-02-05-2025?scl=1&fmt=png-alpha",
+      "alt": "Demat and mutual fund partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 64,
+      "naturalHeight": 64,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 26,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/hands-mutual-connection-new?scl=1&fmt=png-alpha",
+      "alt": "Partners Sign In",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 27,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/pay-emi-v2?scl=1&fmt=png-alpha",
+      "alt": "Pay EMIs image",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 90,
+      "naturalHeight": 90,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 28,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/do-not-call-v1?scl=1&fmt=png-alpha",
+      "alt": "Do not call image",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 18,
+      "naturalHeight": 18,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 29,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/download-the-app-v1?scl=1&fmt=png-alpha",
+      "alt": "Download the app image",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 16,
+      "naturalHeight": 16,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 30,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/facebook-3?scl=1&fmt=png-alpha",
+      "alt": "Facebook",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 96,
+      "naturalHeight": 97,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 31,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/youtube-3?scl=1&fmt=png-alpha",
+      "alt": "Youtube",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 96,
+      "naturalHeight": 97,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 32,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/instagram?scl=1&fmt=png-alpha",
+      "alt": "Instagram",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 96,
+      "naturalHeight": 97,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 33,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/personal-loan-119?scl=1&fmt=png-alpha",
+      "alt": "Personal Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 34,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/personal-loan-sub?scl=1&fmt=png-alpha",
+      "alt": "Personal Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 35,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/check-eligibility-30?scl=1&fmt=png-alpha",
+      "alt": "Check Eligibility",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 36,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/salaried-personal-loan-5?scl=1&fmt=png-alpha",
+      "alt": "Salaried Personal Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 37,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/emi-calculator-31?scl=1&fmt=png-alpha",
+      "alt": "EMI Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 38,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/account-aggregator-9?scl=1&fmt=png-alpha",
+      "alt": "Account Aggregator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 39,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/hot-deals-v1-06-02?scl=1&fmt=png-alpha",
+      "alt": "Hot Deals",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 218,
+      "naturalHeight": 340,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 40,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/deals-99?scl=1&fmt=png-alpha",
+      "alt": "Deals starting @99",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 352,
+      "naturalHeight": 352,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 41,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/50-off?scl=1&fmt=png-alpha",
+      "alt": "Min. 50% off",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 352,
+      "naturalHeight": 352,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 42,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bajaj-pay-39?scl=1&fmt=png-alpha",
+      "alt": "Bajaj Pay",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 43,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bajaj-pay-updated-logo?scl=1&fmt=png-alpha",
+      "alt": "Bajaj Pay",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 44,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/wallet-19?scl=1&fmt=png-alpha",
+      "alt": "Wallet to Bank",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 45,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/refer-earn-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Refer & Earn",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 46,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/mobile-recharge-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Mobile Recharge",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 47,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/fasttag-icon-v1?scl=1&fmt=png-alpha",
+      "alt": "Buy FASTag",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 48,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/bill-payments-and-recharge-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Bill Payments & Other Recharges",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 49,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/add-money-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Wallet",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 50,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/electronics-and-smartphones-11?scl=1&fmt=png-alpha",
+      "alt": "Electronics & Smartphones",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 51,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/easy-emi-loan-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Easy EMI Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 52,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/savings-offer-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Savings Offer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 53,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/smartphones-v5-2?scl=1&fmt=png-alpha",
+      "alt": "Smartphones",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 54,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/led-tvs-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Led TVs",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 55,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/washing-machines-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Washing Machines",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 56,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/laptops-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Laptops",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 57,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/refrigerators-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Refrigerators",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 58,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/air-conditioner-v5?scl=1&fmt=png-alpha",
+      "alt": "Air Conditioner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 59,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/air-coolers-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Air Coolers",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 60,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loans-46?scl=1&fmt=png-alpha",
+      "alt": "Loans",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 61,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/personal-loan-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Personal Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 62,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/gold-loan-icons-2?scl=1&fmt=png-alpha",
+      "alt": "Gold Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 63,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/business-loan-icons-2?scl=1&fmt=png-alpha",
+      "alt": "Business Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 64,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/loan-for-doctor-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Loan for Doctors",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 65,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/home-loan-icon-4?scl=1&fmt=png-alpha",
+      "alt": "Home Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 66,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/secured-business-loan-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Secured Business Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 67,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/loan-against-property-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Property",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 68,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/loan-against-shares-21?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Shares",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 69,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/ca-loan-icons-2?scl=1&fmt=png-alpha",
+      "alt": "Loan for Chartered Accountants",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 70,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/medical-equiment-icons-2?scl=1&fmt=png-alpha",
+      "alt": "Medical Equipment Finance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 71,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/lap-bt-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Property Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 72,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/home-loan-bt-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Home Loan Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 73,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/loan-against-Mutual-funds?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Mutual Funds",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 74,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/loan-against-insurance-2?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Insurance Policy",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 75,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/esop?scl=1&fmt=png-alpha",
+      "alt": "ESOP Financing",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 76,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/easy-emi-loan-28-7-25-1?scl=1&fmt=png-alpha",
+      "alt": "Easy EMI Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 77,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/cars24-icon?scl=1&fmt=png-alpha",
+      "alt": "Buy a Used Car",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 78,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tractor-loan-icon?scl=1&fmt=png-alpha",
+      "alt": "New Tractor Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 79,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/two-wheeler-loan-20?scl=1&fmt=png-alpha",
+      "alt": "Two-wheeler Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 80,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/loan-against-car-icons-2?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Car",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 81,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/car-loan-balance-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Car Loan Balance Transfer and Top-up",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 82,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/new-car-loan-icons-2?scl=1&fmt=png-alpha",
+      "alt": "New Car Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 83,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/lawyer-1?scl=1&fmt=png-alpha",
+      "alt": "Loan for Lawyer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 84,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/blse-icon-13-08-2025?scl=1&fmt=png-alpha",
+      "alt": "Secured Business Loan Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 85,
+      "src": "/content/dam/bajajfinserv/web/in/en/global/image/xaop/xaop-hamburger/secondary/loans/industrial-equipment-finance.png",
+      "alt": "Industrial Equipment Finance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 86,
+      "src": "/content/dam/bajajfinserv/web/in/en/global/image/xaop/xaop-hamburger/secondary/loans/industrial-equipment-finance-balance-transfer.png",
+      "alt": "Industrial Equipment Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 87,
+      "src": "/content/dam/bajajfinserv/web/in/en/global/image/xaop/xaop-hamburger/secondary/loans/industrial-equipment-finance-refinance.png",
+      "alt": "Industrial Equipment Refinance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 88,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/used-car-loan-icons-2?scl=1&fmt=png-alpha",
+      "alt": "Used Car Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 89,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/pl-locator?scl=1&fmt=png-alpha",
+      "alt": "Personal Loan Branch Locator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 90,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/used-tractor-loan-14-08-2025?scl=1&fmt=png-alpha",
+      "alt": "Used Tractor Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 91,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-tractor-14-08-2025?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Tractor",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 92,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tractor-loan-balance-transfer-14-08-2025?scl=1&fmt=png-alpha",
+      "alt": "Tractor Loan Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 93,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loans-flexi-27-11?scl=1&fmt=png-alpha",
+      "alt": "Flexi",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 94,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loans-view-all-27-11?scl=1&fmt=png-alpha",
+      "alt": "View All",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 44,
+      "naturalHeight": 44,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 95,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/two-wheeler-world-17?scl=1&fmt=png-alpha",
+      "alt": "Two Wheeler World",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 96,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/two-wheeler-loan-44?scl=1&fmt=png-alpha",
+      "alt": "Two-wheeler Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 133,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 97,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bike-17?scl=1&fmt=png-alpha",
+      "alt": "Bike",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 98,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/commuter-bike-3?scl=1&fmt=png-alpha",
+      "alt": "Commuter Bike",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 99,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/sports-bike-2?scl=1&fmt=png-alpha",
+      "alt": "Sports Bike",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 100,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tourer-bike-3?scl=1&fmt=png-alpha",
+      "alt": "Tourer Bike",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 101,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/cruiser-bike-1?scl=1&fmt=png-alpha",
+      "alt": "Cruiser Bike",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 102,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/adventure-bike-3?scl=1&fmt=png-alpha",
+      "alt": "Adventure Bike",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 103,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/scooter-4?scl=1&fmt=png-alpha",
+      "alt": "Scooter",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 104,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/electric-vehicle-4?scl=1&fmt=png-alpha",
+      "alt": "Electric Vehicle",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 105,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/best-sellers-1?scl=1&fmt=png-alpha",
+      "alt": "Best Sellers",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 106,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/popular-brands-2?scl=1&fmt=png-alpha",
+      "alt": "Popular Brands",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 107,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/emi-cards-4?scl=1&fmt=png-alpha",
+      "alt": "EMI Card",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 108,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/insta-emi-card-icons-2?scl=1&fmt=png-alpha",
+      "alt": "Insta EMI Card",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 109,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/share-market-20?scl=1&fmt=png-alpha",
+      "alt": "Share Market",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 110,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/open-demat-account-5?scl=1&fmt=png-alpha",
+      "alt": "Open Demat Account",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 111,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/trading-account-14?scl=1&fmt=png-alpha",
+      "alt": "Trading Account",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 112,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/margin-trade-5?scl=1&fmt=png-alpha",
+      "alt": "Margin Trading Facility",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 113,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/us-investing-5?scl=1&fmt=png-alpha",
+      "alt": "Share Market",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 114,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/invest-in-ipo-8?scl=1&fmt=png-alpha",
+      "alt": "Invest in IPO",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 115,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/all-stocks-hb?scl=1&fmt=png-alpha",
+      "alt": "All stocks",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 116,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/top-gainers-hb?scl=1&fmt=png-alpha",
+      "alt": "Top gainers",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 117,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/top-losers-hb?scl=1&fmt=png-alpha",
+      "alt": "Top losers",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 118,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/52-week-high-hb?scl=1&fmt=png-alpha",
+      "alt": "52 week high",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 119,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/52-week-low-hb?scl=1&fmt=png-alpha",
+      "alt": "52 week low",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 120,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-shares-46?scl=1&fmt=png-alpha",
+      "alt": "Loan against shares",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 400,
+      "naturalHeight": 400,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 121,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-world-17?scl=1&fmt=png-alpha",
+      "alt": "Home Loan World",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 122,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-51?scl=1&fmt=png-alpha",
+      "alt": "Home Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 123,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/transfer-your-existing-home-loan-1?scl=1&fmt=png-alpha",
+      "alt": "Transfer your existing Home loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 124,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-property-26?scl=1&fmt=png-alpha",
+      "alt": "Loan against Property",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 125,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-for-salaried-1?scl=1&fmt=png-alpha",
+      "alt": "Home Loan for Salaried",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 126,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-for-self-employed-1?scl=1&fmt=png-alpha",
+      "alt": "Home loan for self employed",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 127,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/lap-bt-27-11?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Property Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 44,
+      "naturalHeight": 44,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 128,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-emi-calculator-6?scl=1&fmt=png-alpha",
+      "alt": "Home Loan EMI Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 129,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-eligibility-calculator-4?scl=1&fmt=png-alpha",
+      "alt": "Home Loan eligibility calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 130,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-balance-transfer-9?scl=1&fmt=png-alpha",
+      "alt": "Home Loan balance transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 131,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-world-view-all-27-11?scl=1&fmt=png-alpha",
+      "alt": "View All",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 44,
+      "naturalHeight": 44,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 132,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/insurance-91?scl=1&fmt=png-alpha",
+      "alt": "Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 133,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/health-insurance-icons-1?scl=1&fmt=png-alpha",
+      "alt": "Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 134,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/term-life-insurance-1?scl=1&fmt=png-alpha",
+      "alt": "Term Life Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 200,
+      "naturalHeight": 200,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 135,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/ulip-plans-v2-2?scl=1&fmt=png-alpha",
+      "alt": "ULIP Plan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 136,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/saving-plan?scl=1&fmt=png-alpha",
+      "alt": "Savings Plan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 100,
+      "naturalHeight": 100,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 137,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/family-insurance-2?scl=1&fmt=png-alpha",
+      "alt": "Family Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 138,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/senior-citizen-health-insurance-2?scl=1&fmt=png-alpha",
+      "alt": "Senior Citizen Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 139,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/critical-illness-insurance-option?scl=1&fmt=png-alpha",
+      "alt": "Critical Illness Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 140,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/child-health-insurance-1?scl=1&fmt=png-alpha",
+      "alt": "Child Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 141,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/pregnancy-and-maternity-health-insurance?scl=1&fmt=png-alpha",
+      "alt": "Pregnancy and Maternity Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 142,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/individual-health-insurance-option?scl=1&fmt=png-alpha",
+      "alt": "Individual Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 143,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/low-income-health-insurance-option?scl=1&fmt=png-alpha",
+      "alt": "Low Income Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 144,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/student-health-insurance-1?scl=1&fmt=png-alpha",
+      "alt": "Student Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 145,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/group-health-insurance-1?scl=1&fmt=png-alpha",
+      "alt": "Group Health Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 146,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/retirement-plan-v2?scl=1&fmt=png-alpha",
+      "alt": "Retirement Plans",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 147,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/child-plan-v2?scl=1&fmt=png-alpha",
+      "alt": "Child Plans",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 148,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/investment-plan-v2?scl=1&fmt=png-alpha",
+      "alt": "Investment Plans",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 149,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/wallet-care-insurance-icons-1?scl=1&fmt=png-alpha",
+      "alt": "Wallet Care",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 150,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/wallet-care-entertainment-icons-1?scl=1&fmt=png-alpha",
+      "alt": "Wallet care entertainment+",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 151,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/personal-accident-cover-icons-1?scl=1&fmt=png-alpha",
+      "alt": "Personal Accident Care",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 152,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/emi-sip-cover-icons-1?scl=1&fmt=png-alpha",
+      "alt": "EMI/SIP Cover",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 153,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/health-prime-max-icons-1?scl=1&fmt=png-alpha",
+      "alt": "Health Prime Max",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 154,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/fonesafe-lite-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Fonesafe Lite",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 155,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/mobile-protect-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Mobile Protect",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 156,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/wallet-protekt-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Wallet Protekt",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 157,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/dengue-cover-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Dengue Cover",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 158,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/niva-bupa-health-plus-plan-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Niva Bupa Health Plus",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 159,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/health-plus-hosptial-cash-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Health Plus Hospital Cash",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 160,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/four-wheeler-insurance-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Four Wheeler Insurance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 161,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/msme-world-23?scl=1&fmt=png-alpha",
+      "alt": "msme-world",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 162,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/business-loan-59?scl=1&fmt=png-alpha",
+      "alt": "Business Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 163,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/secured-business-loan-11?scl=1&fmt=png-alpha",
+      "alt": "Secured Business Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 164,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/blse-icon-13-08-2025?scl=1&fmt=png-alpha",
+      "alt": " Secured Business Loan Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 165,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-property-27?scl=1&fmt=png-alpha",
+      "alt": "Loan against property",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 166,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-property-balance-transfer-1?scl=1&fmt=png-alpha",
+      "alt": "Loans against property balance transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 167,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-share?scl=1&fmt=png-alpha",
+      "alt": "Loan against shares",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 168,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-52?scl=1&fmt=png-alpha",
+      "alt": "Home Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 169,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-mutual-funds-19?scl=1&fmt=png-alpha",
+      "alt": "Loans against mutual funds",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 170,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-bonds-17?scl=1&fmt=png-alpha",
+      "alt": "Loan against bonds",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 171,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-insurance-policy-14?scl=1&fmt=png-alpha",
+      "alt": "Loan against insurance policy",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 172,
+      "src": "/content/dam/bajajfinserv/web/in/en/global/image/xaop/xaop-hamburger/secondary/loans/industrial-equipment-finance.png",
+      "alt": "Industrial Equipment Finance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 173,
+      "src": "/content/dam/bajajfinserv/web/in/en/global/image/xaop/xaop-hamburger/secondary/loans/industrial-equipment-finance-balance-transfer.png",
+      "alt": "Industrial Equipment Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 174,
+      "src": "/content/dam/bajajfinserv/web/in/en/global/image/xaop/xaop-hamburger/secondary/loans/industrial-equipment-finance-refinance.png",
+      "alt": "Industrial Equipment Refinance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 300,
+      "naturalHeight": 300,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 175,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gold-loan-109?scl=1&fmt=png-alpha",
+      "alt": "Gold Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 176,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/apply-for-gold-loan?scl=1&fmt=png-alpha",
+      "alt": "Apply for Gold Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 177,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/transfer-your-gold-loan?scl=1&fmt=png-alpha",
+      "alt": "Transfer your Gold Loan with Us",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 178,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gold-loan-locator?scl=1&fmt=png-alpha",
+      "alt": "Gold Loan Branch Locator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 179,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/investments-25?scl=1&fmt=png-alpha",
+      "alt": "Investments",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 180,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/fixed-deposit-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Fixed Deposit",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 181,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/renew-fixed-deposit-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Renew Fixed Deposit",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 182,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/ulip-plans-v1?scl=1&fmt=png-alpha",
+      "alt": "ULIP Plan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 183,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/saving-plans-v1?scl=1&fmt=png-alpha",
+      "alt": "Savings Plan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 184,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/retirement-plan-v1?scl=1&fmt=png-alpha",
+      "alt": "Retirement Plans",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 185,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/child-plan-v1?scl=1&fmt=png-alpha",
+      "alt": "Child Plans",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 186,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/free-demat-account-2?scl=1&fmt=png-alpha",
+      "alt": "Free Demat Account",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 187,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/invest-in-stocks-2?scl=1&fmt=png-alpha",
+      "alt": "Invest in Stocks",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 188,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/invest-in-ipo-5?scl=1&fmt=png-alpha",
+      "alt": "Invest in IPO",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 189,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/margin-trading-facility-1?scl=1&fmt=png-alpha",
+      "alt": "Margin Trading Facility",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 190,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/equity-mutual-fund-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Equity Mutual Funds",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 191,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/debt-mutual-fund-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Debt Mutual Funds",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 192,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/hybrid-mutual-fund-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Hybrid Mutual Funds",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 193,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/new-fund-offers-icons-1?scl=1&fmt=png-alpha",
+      "alt": "New Fund Offers",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 194,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/open-mutual-fund-account-icon-2?scl=1&fmt=png-alpha",
+      "alt": "Open Mutual Fund Account",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 195,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/fixed-deposit-locator?scl=1&fmt=png-alpha",
+      "alt": "Fixed Deposit Branch Locator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 196,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/auto-world-31?scl=1&fmt=png-alpha",
+      "alt": "Auto World",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 197,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/new-car-loan-12?scl=1&fmt=png-alpha",
+      "alt": "New Car Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 198,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/used-car-loan-15?scl=1&fmt=png-alpha",
+      "alt": "Used Car Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 199,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/loan-against-car-21?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Car",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 200,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/car-loan-bt-3?scl=1&fmt=png-alpha",
+      "alt": "Car Loan Balance Transfer and Top-up",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 201,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/cars24-icon?scl=1&fmt=png-alpha",
+      "alt": "Buy a Used Car",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 202,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/my-garage-1?scl=1&fmt=png-alpha",
+      "alt": "My Garage",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 203,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bajaj-prime-53?scl=1&fmt=png-alpha",
+      "alt": "Bajaj Prime",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 204,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bajaj-prime-6?scl=1&fmt=png-alpha",
+      "alt": "Get Bajaj Prime",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 205,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/easy-emi-loan-15?scl=1&fmt=png-alpha",
+      "alt": "Easy EMI Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 206,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mobiles-on-emi-11-09-2025?scl=1&fmt=png-alpha",
+      "alt": "Mobiles on EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 207,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/electronics-on-emi-offer-11-09-2025?scl=1&fmt=png-alpha",
+      "alt": "Electronics on EMI Offer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 208,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/iphone-on-emi-11-09-2025?scl=1&fmt=png-alpha",
+      "alt": "Iphone on EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 209,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/led-tv-on-emi-11-09-2025?scl=1&fmt=png-alpha",
+      "alt": "LED TV on EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 210,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/refrigerator-on-emi-11-09-2025?scl=1&fmt=png-alpha",
+      "alt": "Refrigerator on EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 211,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/laptop-on-emi-11-09-2025?scl=1&fmt=png-alpha",
+      "alt": "Laptop on EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 212,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/kitchen-appliances-on-emi-11-09-2025?scl=1&fmt=png-alpha",
+      "alt": "Kitchen appliances on EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 213,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/washing-machine-on-emi-11-09-2025?scl=1&fmt=png-alpha",
+      "alt": "Washing machines",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 214,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/calculators-18?scl=1&fmt=png-alpha",
+      "alt": "Calculators",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 215,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/personal-loan-emi-calculator-1?scl=1&fmt=png-alpha",
+      "alt": "Personal Loan EMI Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 216,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/personal-loan-eligibility-calculator-3?scl=1&fmt=png-alpha",
+      "alt": "Personal Loan Eligibility Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 217,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/home-loan-emi-calculator-3?scl=1&fmt=png-alpha",
+      "alt": "Home Loan EMI Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 218,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/home-loan-eligibility-calculator-1?scl=1&fmt=png-alpha",
+      "alt": "Home Loan Eligibility Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 219,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/goods-and-services-tax-gst-calculator?scl=1&fmt=png-alpha",
+      "alt": "Good & Service Tax (GST) Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 220,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/flexi-day-wise-interest-calculator?scl=1&fmt=png-alpha",
+      "alt": "Flexi Day Wise Interest Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 221,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/flexi-transaction-calculator?scl=1&fmt=png-alpha",
+      "alt": "Flexi Transaction Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 222,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/secured-business-loan-eligibility-calculator?scl=1&fmt=png-alpha",
+      "alt": "Secured Business Loan Eligibility Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 223,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/fixed-deposits-interest-calculator?scl=1&fmt=png-alpha",
+      "alt": "Fixed Deposits Interest Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 224,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/twl-1?scl=1&fmt=png-alpha",
+      "alt": "Two wheeler Loan EMI Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 177,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 225,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-car-finance-22?scl=1&fmt=png-alpha",
+      "alt": "New Car Loan EMI Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 177,
+      "naturalHeight": 177,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 226,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/ucf-new?scl=1&fmt=png-alpha",
+      "alt": "Used Car Loan EMI Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 177,
+      "naturalHeight": 177,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 227,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/business-loan-emi-calculator-3?scl=1&fmt=png-alpha",
+      "alt": "All Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 228,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/used-tractor-loan-calculator?scl=1&fmt=png-alpha",
+      "alt": "Used Tractor Loan EMI Calculator",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 229,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/lifestyle-54?scl=1&fmt=png-alpha",
+      "alt": "Lifestyle",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 230,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/hot-deals-2?scl=1&fmt=png-alpha",
+      "alt": "Hot Deals",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 231,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/clearance-sale-4?scl=1&fmt=png-alpha",
+      "alt": "Clearance Sale",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 232,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/kitchen-appliances-21?scl=1&fmt=png-alpha",
+      "alt": "Kitchen Appliances",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 233,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/tyres-7?scl=1&fmt=png-alpha",
+      "alt": "Tyres",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 234,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/camera-lifestyle-2?scl=1&fmt=png-alpha",
+      "alt": "Camera & Accessories",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 235,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/mattresses-16?scl=1&fmt=png-alpha",
+      "alt": "Mattresses",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 236,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/furnitures-5?scl=1&fmt=png-alpha",
+      "alt": "Furniture",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 237,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/watches-lifestyle-2?scl=1&fmt=png-alpha",
+      "alt": "Watches",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 238,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/music-and-audio-7?scl=1&fmt=png-alpha",
+      "alt": "Music & Audio",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 239,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/cycles-lifestyle-2?scl=1&fmt=png-alpha",
+      "alt": "Cycles",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 240,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/mixer-and-grinder-3?scl=1&fmt=png-alpha",
+      "alt": "Mixer & Grinder",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 241,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/luggage-and-travel-2?scl=1&fmt=png-alpha",
+      "alt": "Luggage & Travel",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 242,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/fitness-lifestyle-2?scl=1&fmt=png-alpha",
+      "alt": "Fitness Equipment",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 243,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/fans-5?scl=1&fmt=png-alpha",
+      "alt": "Fans",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 244,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/doctor-world-29?scl=1&fmt=png-alpha",
+      "alt": "Doctor World",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 245,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/personal-loan-for-doctors-5?scl=1&fmt=png-alpha",
+      "alt": "Personal Loan for Doctors",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 246,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/business-loan-for-doctors-2?scl=1&fmt=png-alpha",
+      "alt": "Business loan for Doctors",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 247,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/home-loan-53?scl=1&fmt=png-alpha",
+      "alt": "Home Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 248,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/secured-business-loan-12?scl=1&fmt=png-alpha",
+      "alt": "Secured Business Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 249,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-property-28?scl=1&fmt=png-alpha",
+      "alt": "Loan against property",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 250,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/blse?scl=1&fmt=png-alpha",
+      "alt": "Secured Business Loan Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 251,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-share-2?scl=1&fmt=png-alpha",
+      "alt": "Loan against share",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 252,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gold-loan-47?scl=1&fmt=png-alpha",
+      "alt": "Gold Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 253,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/medical-equipment-finance-13?scl=1&fmt=png-alpha",
+      "alt": "Medical Equipment Finance",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 254,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/engagement-zone-3?scl=1&fmt=png-alpha",
+      "alt": "Engagement Zone",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 255,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/engagement-zone?scl=1&fmt=png-alpha",
+      "alt": "Smart Hub",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 200,
+      "naturalHeight": 200,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 256,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/itr-3?scl=1&fmt=png-alpha",
+      "alt": "ITR Service",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 257,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/my-garage-1?scl=1&fmt=png-alpha",
+      "alt": "My Garage",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 258,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/digi-sarkar-2?scl=1&fmt=png-alpha",
+      "alt": "Digi Sarkar",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 259,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/deals-and-savings-16?scl=1&fmt=png-alpha",
+      "alt": "Deals and Savings",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 260,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/savings-offer-v3?scl=1&fmt=png-alpha",
+      "alt": "Savings Offer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 261,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/easy-emi-v3-1?scl=1&fmt=png-alpha",
+      "alt": " Easy EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 262,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/offer-world-v3-1?scl=1&fmt=png-alpha",
+      "alt": "Offer World",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 263,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/1-emi-off-v3-1?scl=1&fmt=png-alpha",
+      "alt": "1 EMI OFF",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 264,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-launches-v3-1?scl=1&fmt=png-alpha",
+      "alt": "New Launches",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 265,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/zero-down-payment-v3-1?scl=1&fmt=png-alpha",
+      "alt": "Zero Down Payment",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 266,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/clearance-sale-v3-1?scl=1&fmt=png-alpha",
+      "alt": "Clearance Sale",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 267,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bajaj-mall-sale-v3-1?scl=1&fmt=png-alpha",
+      "alt": "Bajaj Mall Sale",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 268,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mobile-on-emi-4?scl=1&fmt=png-alpha",
+      "alt": "Mobiles on EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 269,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mobiles-under-rs-20000?scl=1&fmt=png-alpha",
+      "alt": "Mobiles under ₹20,000",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 270,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mobiles-under-rs-25000?scl=1&fmt=png-alpha",
+      "alt": "Mobiles under ₹25,000",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 271,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mobiles-under-rs-30000?scl=1&fmt=png-alpha",
+      "alt": "Mobiles under ₹30,000",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 272,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mobiles-under-rs-35000?scl=1&fmt=png-alpha",
+      "alt": "Mobiles under ₹35,000",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 273,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mobiles-under-rs-40000?scl=1&fmt=png-alpha",
+      "alt": "Mobiles under ₹40,000",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 274,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mobiles-under-rs-50000?scl=1&fmt=png-alpha",
+      "alt": "Mobiles under ₹50,000",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 275,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/articles-21?scl=1&fmt=png-alpha",
+      "alt": "Articles",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 276,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/articles-emi-1?scl=1&fmt=png-alpha",
+      "alt": "Articles",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 277,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-payments-22?scl=1&fmt=png-alpha",
+      "alt": "Loan Payments",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 278,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/overdue-payment-lp-2?scl=1&fmt=png-alpha",
+      "alt": "Overdue Payments",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 279,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/other-payments-lp-2?scl=1&fmt=png-alpha",
+      "alt": "Other Payments",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 280,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bank-details-documents-6?scl=1&fmt=png-alpha",
+      "alt": "Bank details/ Documents",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 281,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/document-centre-mandate-2?scl=1&fmt=png-alpha",
+      "alt": "Document Center",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 282,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mandate-mang-2?scl=1&fmt=png-alpha",
+      "alt": "Bank details & Documents",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 283,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tax-invoice-certificate-1?scl=1&fmt=png-alpha",
+      "alt": "Tax Invoice Certificate",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 284,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/do-not-call-service-16?scl=1&fmt=png-alpha",
+      "alt": "Do Not Call Service",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 285,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/do-not-call-service-2?scl=1&fmt=png-alpha",
+      "alt": "Do Not Call Service",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 286,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/your-things-17?scl=1&fmt=png-alpha",
+      "alt": "Your Things",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 287,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/hamara-mall-orders-1?scl=1",
+      "alt": "Hamara Mall Orders",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 144,
+      "naturalHeight": 144,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 288,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/your-things-your-orders-27-01?scl=1&fmt=png-alpha",
+      "alt": "Your Orders",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 289,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/rewards-35?scl=1&fmt=png-alpha",
+      "alt": "Rewards",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 290,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/prime-new-icon?scl=1&fmt=png-alpha",
+      "alt": "Explore Bajaj Prime",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 291,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/explore-rewards-icon?scl=1&fmt=png-alpha",
+      "alt": "Explore Rewards",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 292,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/deals-and-gift-cards-icon?scl=1&fmt=png-alpha",
+      "alt": "Buy Deals & Gift cards",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 176,
+      "naturalHeight": 176,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 293,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/partners-26?scl=1&fmt=png-alpha",
+      "alt": "Partners",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 294,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/fixed-deposit-ifa-partner-v1-1?scl=1&fmt=png-alpha",
+      "alt": "Fixed Deposit (IFA) Partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 180,
+      "naturalHeight": 180,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 295,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-dsa-partner-v1?scl=1&fmt=png-alpha",
+      "alt": "Loan (DSA) Partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 180,
+      "naturalHeight": 180,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 296,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/debt-management-partner-v1-1?scl=1&fmt=png-alpha",
+      "alt": "Debt Management Partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 180,
+      "naturalHeight": 180,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 297,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/emi-network-partner-v1-1?scl=1&fmt=png-alpha",
+      "alt": "EMI Network Partner",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 180,
+      "naturalHeight": 180,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 298,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/become-a-merchant-v1-1?scl=1&fmt=png-alpha",
+      "alt": "Became a Merchant",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 180,
+      "naturalHeight": 180,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 299,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/partner-sign-in-v1?scl=1&fmt=png-alpha",
+      "alt": "Partner Sign-in",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 180,
+      "naturalHeight": 180,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 300,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/whats-new-11?scl=1&fmt=png-alpha",
+      "alt": "What's New",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 301,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/share-market-8?scl=1&fmt=png-alpha",
+      "alt": "Trade directly with your Demat A/c",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 302,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/itr-2?scl=1&fmt=png-alpha",
+      "alt": "ITR",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 303,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/my-garrage?scl=1&fmt=png-alpha",
+      "alt": "My Garage",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 304,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/videos-13?scl=1&fmt=png-alpha",
+      "alt": "Watch Live",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 305,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/video-wall-small-icon-13-08-2025?scl=1&fmt=png-alpha",
+      "alt": "Videowall",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 306,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/live-videos-1?scl=1&fmt=png-alpha",
+      "alt": "Live Videos",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 307,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/all-on-emi-18?scl=1&fmt=png-alpha",
+      "alt": "All on EMI",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 308,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/savings-offer-v5?scl=1&fmt=png-alpha",
+      "alt": "Savings Offer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 309,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/smartphones-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Smartphones",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 310,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/led-tvs-v5?scl=1&fmt=png-alpha",
+      "alt": "LED TVs",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 311,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/washing-machines-v5?scl=1&fmt=png-alpha",
+      "alt": "Washing Machines",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 312,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/laptops-v5?scl=1&fmt=png-alpha",
+      "alt": "Laptops",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 313,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/refrigerators-v5?scl=1&fmt=png-alpha",
+      "alt": "Refrigerators",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 314,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/air-conditioners-v5?scl=1&fmt=png-alpha",
+      "alt": "Air Conditioners",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 315,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/air-coolers-v5?scl=1&fmt=png-alpha",
+      "alt": "Air Coolers",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 316,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/water-purifiers-v5?scl=1&fmt=png-alpha",
+      "alt": "Water Purifiers",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 317,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tablets-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Tablets",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 318,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/kitchen-appliances-v5?scl=1&fmt=png-alpha",
+      "alt": "Kitchen Appliances",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 319,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mattresses-v5?scl=1&fmt=png-alpha",
+      "alt": "Mattresses",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 320,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/furniture-v5?scl=1&fmt=png-alpha",
+      "alt": "Furniture",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 321,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/music-and-audio-v5?scl=1&fmt=png-alpha",
+      "alt": "Music and Audio",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 322,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/cameras-and-accessories-v5?scl=1&fmt=png-alpha",
+      "alt": "Cameras & Accessories",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 323,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/cycles-v5-1?scl=1&fmt=png-alpha",
+      "alt": "Cycle",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 324,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/watches-v5?scl=1&fmt=png-alpha",
+      "alt": "Watches",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 325,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tyres-v5?scl=1&fmt=png-alpha",
+      "alt": "Tyres",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 326,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/luggage-and-travel-v5?scl=1&fmt=png-alpha",
+      "alt": "Luggage & Travel",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 327,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/fitness-equipment-v5?scl=1&fmt=png-alpha",
+      "alt": "Fitness Equipment",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 328,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tractor-v5?scl=1&fmt=png-alpha",
+      "alt": "Tractor",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 329,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/easy-emi-loan-v5?scl=1&fmt=png-alpha",
+      "alt": "Easy EMI Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 330,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/brand-offers-5?scl=1&fmt=png-alpha",
+      "alt": "Brand Offers",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 331,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/vivo-40?scl=1&fmt=png-alpha",
+      "alt": "vivo Mobiles",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 332,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/oppo-32?scl=1&fmt=png-alpha",
+      "alt": "OPPO Mobiles",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 333,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/xiaomi-14?scl=1&fmt=png-alpha",
+      "alt": "Xiaomi Mobiles",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 334,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/sony-25?scl=1&fmt=png-alpha",
+      "alt": "Sony LED TVs",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 335,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/samsung-34?scl=1&fmt=png-alpha",
+      "alt": "Samsung LED TVs",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 336,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/lg-30?scl=1&fmt=png-alpha",
+      "alt": "LG LED TVs",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 337,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/haier-14?scl=1&fmt=png-alpha",
+      "alt": "Haier LED TVs",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 338,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/godrej-9?scl=1&fmt=png-alpha",
+      "alt": "Godrej Refrigerators",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 339,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/voltas-16?scl=1&fmt=png-alpha",
+      "alt": "Voltas Washing Machines",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 88,
+      "naturalHeight": 88,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 340,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tractor-world-2?scl=1&fmt=png-alpha",
+      "alt": "Tractor World",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 341,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-tractor-loan-v1-2?scl=1&fmt=png-alpha",
+      "alt": "New Tractor Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 342,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/used-tractor-loan-v1-3?scl=1&fmt=png-alpha",
+      "alt": "Used Tractor Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 343,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/loan-against-tractor-v1-1?scl=1&fmt=png-alpha",
+      "alt": "Loan Against Tractor",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 344,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/tractor-loan-balance-transfer-v1-1?scl=1&fmt=png-alpha",
+      "alt": "Tractor Loan Balance Transfer",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 345,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/mnew-car-finance?scl=1&fmt=png-alpha",
+      "alt": "New Car Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 164,
+      "naturalHeight": 255,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 346,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-car-loan-30?scl=1&fmt=png-alpha",
+      "alt": "New Car Loan",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 347,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-cars-under-rs-10-lakh?scl=1&fmt=png-alpha",
+      "alt": "New Cars Under ₹10 Lakh",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 348,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-cars-10-15-lakh?scl=1&fmt=png-alpha",
+      "alt": "New Cars – ₹10–₹15 Lakh",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 349,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-cars-15-20-lakh?scl=1&fmt=png-alpha",
+      "alt": "New Cars – ₹15–₹20 Lakh",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 350,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-cars-20-25-lakh?scl=1&fmt=png-alpha",
+      "alt": "New Cars – ₹20–₹25 Lakh",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 351,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/new-car-brands-10?scl=1&fmt=png-alpha",
+      "alt": "New Car Brands",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 352,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/petrol-new-cars?scl=1&fmt=png-alpha",
+      "alt": "Petrol – New Cars",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 353,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/diesel-new-cars?scl=1&fmt=png-alpha",
+      "alt": "Diesel – New Cars",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 354,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/electric-new-cars?scl=1&fmt=png-alpha",
+      "alt": "Electric – New Cars",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 355,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/cng-new-cars?scl=1&fmt=png-alpha",
+      "alt": "CNG – New Cars",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 356,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/hybrid-new-cars?scl=1&fmt=png-alpha",
+      "alt": "Hybrid – New Cars",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 132,
+      "naturalHeight": 132,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 357,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/facebook-3?scl=1&fmt=png-alpha",
+      "alt": "Facebook",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 96,
+      "naturalHeight": 97,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 358,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/youtube-3?scl=1&fmt=png-alpha",
+      "alt": "Youtube",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 96,
+      "naturalHeight": 97,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 359,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/instagram?scl=1&fmt=png-alpha",
+      "alt": "Instagram",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 96,
+      "naturalHeight": 97,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 360,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/you-have-a-pre-approved-offer-of-up-to?scl=1&fmt=png-alpha",
+      "alt": "Pre-approved offer",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 56,
+      "naturalHeight": 57,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 361,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/SALPL_PDP_image_1?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_1",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 362,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-07e79c9f-a3a6-42eb-b96f-d4e84e0509ad-1?scl=1",
+      "alt": "All you need to know about our personal loan",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 363,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/SALPL_PDP_image_2?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_2",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 364,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/SALPL_PDP_image_3?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_3",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 365,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-07e79c9f-a3a6-42eb-b96f-d4e84e0509ad-1?scl=1",
+      "alt": "All you need to know about our personal loan",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 366,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/SALPL_PDP_image_4?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_4",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 367,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/SALPL_PDP_image_5?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_5",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 368,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/SALPL_PDP_image_1?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_1",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 369,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/SALPL_PDP_image_2?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_2",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 370,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/SALPL_PDP_image_3?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_3",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 371,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/SALPL_PDP_image_4?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_4",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 372,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinancestage/SALPL_PDP_image_5?scl=1&fmt=png-alpha",
+      "alt": "Personal loan -SALPL_PDP_image_5",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 1029,
+      "naturalHeight": 666,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 373,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/PL_PDP_01_24_hour_disbural?scl=1&fmt=png-alpha",
+      "alt": "/content/dam/bajajfinserv/web/in/en/xaop/assets/sku-image-asset/loan/personal-loan/pl_pdp_featureicon/PL_PDP_01_24_hour_disbural.png",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 72,
+      "naturalHeight": 72,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 374,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/PL_PDP_02_Flexible_Loan_Tenures?scl=1&fmt=png-alpha",
+      "alt": "/content/dam/bajajfinserv/web/in/en/xaop/assets/sku-image-asset/loan/personal-loan/pl_pdp_featureicon/PL_PDP_02_Flexible_Loan_Tenures.png",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 72,
+      "naturalHeight": 72,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 375,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/PL_PDP_03_No_Collateral?scl=1&fmt=png-alpha",
+      "alt": "/content/dam/bajajfinserv/web/in/en/xaop/assets/sku-image-asset/loan/personal-loan/pl_pdp_featureicon/PL_PDP_03_No_Collateral.png",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 72,
+      "naturalHeight": 72,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 376,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/PL_PDP_05_No_Hidden_Charges?scl=1&fmt=png-alpha",
+      "alt": "/content/dam/bajajfinserv/web/in/en/xaop/assets/sku-image-asset/loan/personal-loan/pl_pdp_featureicon/PL_PDP_05_No_Hidden_Charges.png",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 72,
+      "naturalHeight": 72,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 377,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/credit-health-plus-4?scl=1&fmt=png-alpha",
+      "alt": "Financial Fitness Report",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 71,
+      "naturalHeight": 71,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 378,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/PL_PDP_01_24_hour_disbural?scl=1&fmt=png-alpha",
+      "alt": "/content/dam/bajajfinserv/web/in/en/xaop/assets/sku-image-asset/loan/personal-loan/pl_pdp_featureicon/PL_PDP_01_24_hour_disbural.png",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 72,
+      "naturalHeight": 72,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 379,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/PL_PDP_02_Flexible_Loan_Tenures?scl=1&fmt=png-alpha",
+      "alt": "/content/dam/bajajfinserv/web/in/en/xaop/assets/sku-image-asset/loan/personal-loan/pl_pdp_featureicon/PL_PDP_02_Flexible_Loan_Tenures.png",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 72,
+      "naturalHeight": 72,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 380,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/PL_PDP_03_No_Collateral?scl=1&fmt=png-alpha",
+      "alt": "/content/dam/bajajfinserv/web/in/en/xaop/assets/sku-image-asset/loan/personal-loan/pl_pdp_featureicon/PL_PDP_03_No_Collateral.png",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 72,
+      "naturalHeight": 72,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 381,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/PL_PDP_05_No_Hidden_Charges?scl=1&fmt=png-alpha",
+      "alt": "/content/dam/bajajfinserv/web/in/en/xaop/assets/sku-image-asset/loan/personal-loan/pl_pdp_featureicon/PL_PDP_05_No_Hidden_Charges.png",
+      "visible": false,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 72,
+      "naturalHeight": 72,
+      "status": "WARNING",
+      "severity": "Low",
+      "issues": [
+        "Image hidden / offscreen"
+      ]
+    },
+    {
+      "index": 382,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/emi-calculator-12?scl=1&fmt=png-alpha",
+      "alt": null,
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 80,
+      "naturalHeight": 80,
+      "status": "WARNING",
+      "severity": "Medium",
+      "issues": [
+        "Missing alt attribute"
+      ]
+    },
+    {
+      "index": 383,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-4fabb98f-53d1-4bcf-a62b-d76955b60d40?scl=1",
+      "alt": "Features and benefits of Personal Loan",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 384,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-9a36103e-2f7f-4de6-800a-da5cbde22643?scl=1",
+      "alt": "Eligibility Criteria & Documents Required for Personal Loan",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 385,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-ae2ce4b5-b198-4b38-8db1-be9b9d60aca1?scl=1",
+      "alt": "How to apply for a Personal Loan",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 386,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-c8223bf8-fa05-4d24-908d-87690a7b42fe-1?scl=1",
+      "alt": "Compare Personal Loan variants",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 387,
+      "src": null,
+      "alt": "profile image",
+      "visible": true,
+      "loaded": false,
+      "brokenFromNetwork": false,
+      "naturalWidth": 0,
+      "naturalHeight": 0,
+      "status": "FAIL",
+      "severity": "High",
+      "issues": [
+        "Image not loaded or naturalWidth = 0"
+      ]
+    },
+    {
+      "index": 388,
+      "src": null,
+      "alt": "profile image",
+      "visible": true,
+      "loaded": false,
+      "brokenFromNetwork": false,
+      "naturalWidth": 0,
+      "naturalHeight": 0,
+      "status": "FAIL",
+      "severity": "High",
+      "issues": [
+        "Image not loaded or naturalWidth = 0"
+      ]
+    },
+    {
+      "index": 389,
+      "src": null,
+      "alt": "profile image",
+      "visible": true,
+      "loaded": false,
+      "brokenFromNetwork": false,
+      "naturalWidth": 0,
+      "naturalHeight": 0,
+      "status": "FAIL",
+      "severity": "High",
+      "issues": [
+        "Image not loaded or naturalWidth = 0"
+      ]
+    },
+    {
+      "index": 390,
+      "src": null,
+      "alt": "profile image",
+      "visible": true,
+      "loaded": false,
+      "brokenFromNetwork": false,
+      "naturalWidth": 0,
+      "naturalHeight": 0,
+      "status": "FAIL",
+      "severity": "High",
+      "issues": [
+        "Image not loaded or naturalWidth = 0"
+      ]
+    },
+    {
+      "index": 391,
+      "src": null,
+      "alt": "profile image",
+      "visible": true,
+      "loaded": false,
+      "brokenFromNetwork": false,
+      "naturalWidth": 0,
+      "naturalHeight": 0,
+      "status": "FAIL",
+      "severity": "High",
+      "issues": [
+        "Image not loaded or naturalWidth = 0"
+      ]
+    },
+    {
+      "index": 392,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-c6de1d85-79dd-4f4f-a6c0-8e969484d5b7?scl=1",
+      "alt": "Loan se fees nahi, future invest kiya",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 393,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-f10bd7eb-0b9c-4e32-931f-530160fc87a5?scl=1",
+      "alt": "Papa, Shimla chalein? Loan ready hai!",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 394,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-6adcaf2e-b299-4a78-ac80-dcf40e09da4e?scl=1",
+      "alt": "Pre-approved loan, perfect shaadi moment",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 395,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-2a262c80-d4bb-42db-bac6-42861c064e02?scl=1",
+      "alt": "Apna salon, loan ke support se",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 396,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-c5174e1b-6963-429e-b8ee-a4669d898c10?scl=1",
+      "alt": "Pre-approved loan, surgery without delay",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 397,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-a2ce3c46-0d9a-46b0-8f50-6102186e71c7?scl=1",
+      "alt": "Roof damage? Loan saved the day",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 398,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/gcc-fbbaecad-f60d-408c-aab0-a74826c8fa79?scl=1",
+      "alt": "Loan se cloud kitchen ka sapna poora",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 480,
+      "naturalHeight": 270,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    },
+    {
+      "index": 399,
+      "src": "https://cms-assets.bajajfinserv.in/is/image/bajajfinance/bajaj-logo-12-11?scl=1&fmt=png-alpha",
+      "alt": "Company Name",
+      "visible": true,
+      "loaded": true,
+      "brokenFromNetwork": false,
+      "naturalWidth": 244,
+      "naturalHeight": 97,
+      "status": "PASS",
+      "severity": "None",
+      "issues": []
+    }
+  ]
+}

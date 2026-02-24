@@ -1,0 +1,19 @@
+{
+  "name": "click-audit-backend",
+  "version": "1.0.0",
+  "description": "Click Audit API Server - Express backend for auditing clickable elements",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "audit": "node auditClicks.js"
+  },
+  "keywords": ["playwright", "audit", "api", "express"],
+  "author": "Prasad Gore",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "playwright": "^1.58.2"
+  }
+}
